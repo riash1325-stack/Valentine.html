@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Valentine Proposal 💖</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      background: #ffe6f0;
+      padding-top: 50px;
+    }
+    .question {
+      font-size: 22px;
+      margin: 30px;
+    }
+    button {
+      padding: 12px 25px;
+      font-size: 18px;
+      margin: 10px;
+      cursor: pointer;
+    }
+    #noBtn {
+      position: absolute;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div id="content">
+    <div class="question">Q1: Are you the bug in my life? 🐞</div>
+    <div>Because everything feels wrong without you.</div>
+
+    <div class="question">Q2: Are you an infinite loop?</div>
+    <div>Because I never want to escape you.</div>
+
+    <div class="question">Q3: Are you my final commit?</div>
+    <div>Because I want to keep you forever.</div>
+
+    <div class="question"><b>Final Question 💘</b></div>
+    <div class="question">Will you be my Valentine?</div>
+
+    <button onclick="yesClicked()">YES 💖</button>
+    <button id="noBtn" onmouseover="moveNo()">NO 😜</button>
+  </div>
+
+  <script>
+    function yesClicked() {
+      document.body.innerHTML =
+        "<h1>YAYYYYY 💕</h1><h2>I knew you'd say YES ❤️</h2>";
+    }
+
+    function moveNo() {
+      const x = Math.random() * (window.innerWidth - 100);
+      const y = Math.random() * (window.innerHeight - 100);
+      const noBtn = document.getElementById("noBtn");
+      noBtn.style.left = x + "px";
+      noBtn.style.top = y + "px";
+    }
+  </script>
+
+</body>
+</html>
